@@ -1,0 +1,13 @@
+.sobak {
+    height: 300px;
+    object-fit: contain;
+    border: 3px solid black;
+}
+
+.CrDog {
+    display: flex;
+    width: 300px;
+    height: 100px;
+    font-size: 30px;
+    justify-self: center;
+}
